@@ -1,0 +1,14 @@
+Source File: shipsec1_s526_y_golden.mtx
+Total Elements: 140874
+Pattern: Interleaved (Index % 8)
+-----------------------------------------------------------------
+Filename                            | Pattern    | Count     
+-----------------------------------------------------------------
+shipsec1_s526_y1.dat                | i % 8 == 0 | 17610     
+shipsec1_s526_y2.dat                | i % 8 == 1 | 17610     
+shipsec1_s526_y3.dat                | i % 8 == 2 | 17609     
+shipsec1_s526_y4.dat                | i % 8 == 3 | 17609     
+shipsec1_s526_y5.dat                | i % 8 == 4 | 17609     
+shipsec1_s526_y6.dat                | i % 8 == 5 | 17609     
+shipsec1_s526_y7.dat                | i % 8 == 6 | 17609     
+shipsec1_s526_y8.dat                | i % 8 == 7 | 17609     

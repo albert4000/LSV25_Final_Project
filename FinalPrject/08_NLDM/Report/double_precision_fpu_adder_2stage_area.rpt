@@ -1,0 +1,54 @@
+ 
+****************************************
+Report : area
+Design : double_precision_fpu_adder_2stage
+Version: U-2022.12
+Date   : Mon Dec 22 20:16:28 2025
+****************************************
+
+Library(s) Used:
+
+    asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120 (File: /home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/09_NLDM_DB/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.db)
+    asap7sc7p5t_AO_RVT_TT_nldm_211120 (File: /home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/09_NLDM_DB/asap7sc7p5t_AO_RVT_TT_nldm_211120.db)
+    asap7sc7p5t_OA_RVT_TT_nldm_211120 (File: /home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/09_NLDM_DB/asap7sc7p5t_OA_RVT_TT_nldm_211120.db)
+    asap7sc7p5t_INVBUF_RVT_TT_nldm_211120 (File: /home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/09_NLDM_DB/asap7sc7p5t_INVBUF_RVT_TT_nldm_220122.db)
+    asap7sc7p5t_SEQ_RVT_TT_nldm_220123 (File: /home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/09_NLDM_DB/asap7sc7p5t_SEQ_RVT_TT_nldm_220123.db)
+
+Number of ports:                          997
+Number of nets:                          6344
+Number of cells:                         5502
+Number of combinational cells:           5294
+Number of sequential cells:               201
+Number of macros/black boxes:               0
+Number of buf/inv:                       1472
+Number of references:                     105
+
+Combinational area:                386.909460
+Buf/Inv area:                       71.966881
+Noncombinational area:              58.611598
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                   445.521058
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  --------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-    Noncombi-  Black-
+                                  Total      Total    national  national   boxes   Design
+--------------------------------  ---------  -------  --------  ---------  ------  ---------------------------------------------------------
+double_precision_fpu_adder_2stage  445.5211    100.0  235.3358    58.6116  0.0000  double_precision_fpu_adder_2stage
+add_104                             38.4037      8.6   38.4037     0.0000  0.0000  double_precision_fpu_adder_2stage_DW01_add_4
+add_161                              2.2307      0.5    2.2307     0.0000  0.0000  double_precision_fpu_adder_2stage_DW01_inc_49_DW01_inc_52
+add_187                             16.8545      3.8   16.8545     0.0000  0.0000  double_precision_fpu_adder_2stage_DW01_add_12
+gte_84                              15.0028      3.4   15.0028     0.0000  0.0000  double_precision_fpu_adder_2stage_DW_cmp_4
+sub_104                             49.7470     11.2   49.7470     0.0000  0.0000  double_precision_fpu_adder_2stage_DW01_sub_10
+sub_31_C98                          22.0158      4.9   22.0158     0.0000  0.0000  double_precision_fpu_adder_2stage_DW01_dec_1
+sub_96                               7.3192      1.6    7.3192     0.0000  0.0000  double_precision_fpu_adder_2stage_DW01_sub_3
+--------------------------------  ---------  -------  --------  ---------  ------  ---------------------------------------------------------
+Total                                                 386.9095    58.6116  0.0000
+
+1

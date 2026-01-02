@@ -1,0 +1,12 @@
+Source: s3dkt3m2_s526_L_tril.mtx
+Total NNZ: 1921955
+Row Pointer Parts: 1
+Data Banks: 4
+Max Value Entries/File: 131072
+Max Col Entries/File: 262144
+Total Value Parts: 4
+Total Col Parts: 2
+Structure:
+  _LRP*.dat  : Row Pointers (32-bit)
+  _LVAL*.dat : Values (64-bit)
+  _LCOL*.dat : Column Indices (32-bit)

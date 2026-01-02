@@ -1,0 +1,14 @@
+Source File: shallow_water1_s526_y_golden.mtx
+Total Elements: 81920
+Pattern: Interleaved (Index % 8)
+-----------------------------------------------------------------
+Filename                            | Pattern    | Count     
+-----------------------------------------------------------------
+shallow_water1_s526_y1.dat          | i % 8 == 0 | 10240     
+shallow_water1_s526_y2.dat          | i % 8 == 1 | 10240     
+shallow_water1_s526_y3.dat          | i % 8 == 2 | 10240     
+shallow_water1_s526_y4.dat          | i % 8 == 3 | 10240     
+shallow_water1_s526_y5.dat          | i % 8 == 4 | 10240     
+shallow_water1_s526_y6.dat          | i % 8 == 5 | 10240     
+shallow_water1_s526_y7.dat          | i % 8 == 6 | 10240     
+shallow_water1_s526_y8.dat          | i % 8 == 7 | 10240     

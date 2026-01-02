@@ -1,0 +1,14 @@
+Source File: pdb1HYS_s526_y_golden.mtx
+Total Elements: 36417
+Pattern: Interleaved (Index % 8)
+-----------------------------------------------------------------
+Filename                            | Pattern    | Count     
+-----------------------------------------------------------------
+pdb1HYS_s526_y1.dat                 | i % 8 == 0 | 4553      
+pdb1HYS_s526_y2.dat                 | i % 8 == 1 | 4552      
+pdb1HYS_s526_y3.dat                 | i % 8 == 2 | 4552      
+pdb1HYS_s526_y4.dat                 | i % 8 == 3 | 4552      
+pdb1HYS_s526_y5.dat                 | i % 8 == 4 | 4552      
+pdb1HYS_s526_y6.dat                 | i % 8 == 5 | 4552      
+pdb1HYS_s526_y7.dat                 | i % 8 == 6 | 4552      
+pdb1HYS_s526_y8.dat                 | i % 8 == 7 | 4552      

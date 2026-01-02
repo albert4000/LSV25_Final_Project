@@ -1,0 +1,10 @@
+Source: shallow_water1_s526_L_tril.mtx
+Total NNZ: 204800
+Row Pointer Parts: 1
+Data Banks: 4
+Entries per Data File: 131072
+Total Data Parts: 1
+Structure:
+  _LRP*.dat  : Row Pointers (32-bit) [Skipped ptr[0]]
+  _LVal*.dat : Values (64-bit)
+  _LCol*.dat : Column Indices (32-bit)

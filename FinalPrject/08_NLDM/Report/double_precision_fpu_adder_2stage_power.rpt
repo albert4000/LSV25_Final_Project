@@ -1,0 +1,66 @@
+Loading db file '/home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/09_NLDM_DB/asap7sc7p5t_SEQ_RVT_TT_nldm_220123.db'
+Loading db file '/home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/09_NLDM_DB/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.db'
+Loading db file '/home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/09_NLDM_DB/asap7sc7p5t_INVBUF_RVT_TT_nldm_220122.db'
+Loading db file '/home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/09_NLDM_DB/asap7sc7p5t_AO_RVT_TT_nldm_211120.db'
+Loading db file '/home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/09_NLDM_DB/asap7sc7p5t_OA_RVT_TT_nldm_211120.db'
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : double_precision_fpu_adder_2stage
+Version: U-2022.12
+Date   : Mon Dec 22 20:16:34 2025
+****************************************
+
+
+Library(s) Used:
+
+    asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120 (File: /home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/09_NLDM_DB/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.db)
+    asap7sc7p5t_AO_RVT_TT_nldm_211120 (File: /home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/09_NLDM_DB/asap7sc7p5t_AO_RVT_TT_nldm_211120.db)
+    asap7sc7p5t_OA_RVT_TT_nldm_211120 (File: /home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/09_NLDM_DB/asap7sc7p5t_OA_RVT_TT_nldm_211120.db)
+    asap7sc7p5t_INVBUF_RVT_TT_nldm_211120 (File: /home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/09_NLDM_DB/asap7sc7p5t_INVBUF_RVT_TT_nldm_220122.db)
+    asap7sc7p5t_SEQ_RVT_TT_nldm_220123 (File: /home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/09_NLDM_DB/asap7sc7p5t_SEQ_RVT_TT_nldm_220123.db)
+
+
+Operating Conditions: PVT_0P7V_25C   Library: asap7sc7p5t_INVBUF_RVT_TT_nldm_211120
+Wire Load Model Mode: top
+
+
+Global Operating Voltage = 0.7  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ps
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  = 202.2623 uW   (69%)
+  Net Switching Power  =  92.1765 uW   (31%)
+                         ---------
+Total Dynamic Power    = 294.4389 uW  (100%)
+
+Cell Leakage Power     = 416.0188 nW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network      0.1382            0.0000            0.0000            0.1382  (  46.86%)  i
+register       1.0834e-02        2.8966e-03        4.4549e+04        1.3775e-02  (   4.67%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational  5.3268e-02        8.9280e-02        3.7147e+05            0.1429  (  48.47%)
+--------------------------------------------------------------------------------------------------
+Total              0.2023 mW     9.2177e-02 mW     4.1602e+05 pW         0.2949 mW
+1

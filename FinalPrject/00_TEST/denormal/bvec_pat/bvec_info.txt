@@ -1,0 +1,14 @@
+Source File: denormal_s526_b_input.mtx
+Total Elements: 89400
+Max Elements Per File: 125000
+-----------------------------------------------------------------
+Filename                            | Start_Idx  | Count     
+-----------------------------------------------------------------
+denormal_s526_b1.dat                | 0          | 89400     
+denormal_s526_b2.dat                | 125000     | 0         
+denormal_s526_b3.dat                | 250000     | 0         
+denormal_s526_b4.dat                | 375000     | 0         
+denormal_s526_b5.dat                | 500000     | 0         
+denormal_s526_b6.dat                | 625000     | 0         
+denormal_s526_b7.dat                | 750000     | 0         
+denormal_s526_b8.dat                | 875000     | 0         

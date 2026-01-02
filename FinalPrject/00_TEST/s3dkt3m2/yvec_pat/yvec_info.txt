@@ -1,0 +1,14 @@
+Source File: s3dkt3m2_s526_y_golden.mtx
+Total Elements: 90449
+Pattern: Interleaved (Index % 8)
+-----------------------------------------------------------------
+Filename                            | Pattern    | Count     
+-----------------------------------------------------------------
+s3dkt3m2_s526_y1.dat                | i % 8 == 0 | 11307     
+s3dkt3m2_s526_y2.dat                | i % 8 == 1 | 11306     
+s3dkt3m2_s526_y3.dat                | i % 8 == 2 | 11306     
+s3dkt3m2_s526_y4.dat                | i % 8 == 3 | 11306     
+s3dkt3m2_s526_y5.dat                | i % 8 == 4 | 11306     
+s3dkt3m2_s526_y6.dat                | i % 8 == 5 | 11306     
+s3dkt3m2_s526_y7.dat                | i % 8 == 6 | 11306     
+s3dkt3m2_s526_y8.dat                | i % 8 == 7 | 11306     

@@ -1,0 +1,75 @@
+*** Using c compiler gcc instead of cc ...
+                         Chronologic VCS (TM)
+         Version T-2022.06_Full64 -- Sun Dec 21 16:14:05 2025
+
+                    Copyright (c) 1991 - 2022 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file '../01_RTL/tb_double_precision_fpu_adder.sv'
+Parsing design file '../01_RTL/double_adder.v'
+Top Level Modules:
+       tb_double_precision_fpu_adder
+TimeScale is 1 ns / 1 ps
+Starting vcs inline pass...
+
+1 module and 0 UDP read.
+recompiling module tb_double_precision_fpu_adder
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv ]; then chmod a-x ../simv; fi
+g++  -o ../simv      -rdynamic  -Wl,-rpath='$ORIGIN'/simv.daidir -Wl,-rpath=./simv.daidir -Wl,-rpath=/usr/cad/synopsys/vcs/2022.06/linux64/lib -L/usr/cad/synopsys/vcs/2022.06/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _28305_archive_1.so _prev_archive_1.so  SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o           -lvirsim -lerrorinf -lsnpsmalloc -lvfs    -lvcsnew -lsimprofile -luclinative /usr/cad/synopsys/vcs/2022.06/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive        _vcs_pli_stub_.o   /usr/cad/synopsys/vcs/2022.06/linux64/lib/vcs_save_restore_new.o /usr/cad/synopsys/verdi/cur/share/PLI/VCS/LINUX64/pli.a -ldl  -lc -lm -lpthread -ldl 
+../simv up to date
+Notice: timing checks disabled with +notimingcheck at compile-time
+Chronologic VCS simulator copyright 1991-2022
+Contains Synopsys proprietary information.
+Compiler version T-2022.06_Full64; Runtime version T-2022.06_Full64;  Dec 21 16:14 2025
+FAIL [0 + 3.0] 0 + normal:
+  a=0000000000000000 (+/-0)
+  b=4008000000000000 (3.000000e+00)
+  got=0000000000000000 (0.000000e+00)
+  exp=4008000000000000 (3.000000e+00)
+  ovf_udf=0
+$stop at time 26000 Scope: tb_double_precision_fpu_adder.apply_and_check File: ../01_RTL/tb_double_precision_fpu_adder.sv Line: 105
+ucli% 
+ucli% next
+tb_double_precision_fpu_adder.sv, 151 :       enable = 1'b0;
+ucli% next
+tb_double_precision_fpu_adder.sv, 152 :       @(posedge clk);
+ucli% next
+tb_double_precision_fpu_adder.sv, 33 :   always #5 clk = ~clk;  // 100MHz
+ucli% next
+tb_double_precision_fpu_adder.sv, 33 :   always #5 clk = ~clk;  // 100MHz
+ucli% next
+tb_double_precision_fpu_adder.sv, 165 :     repeat (2) @(posedge clk);
+ucli% next
+tb_double_precision_fpu_adder.sv, 172 :     apply_and_check(dbl_to_bits(3.0), 64'h0000_0000_0000_0000,  "3.0 + 0");
+ucli% next
+tb_double_precision_fpu_adder.sv, 172 :     apply_and_check(dbl_to_bits(3.0), 64'h0000_0000_0000_0000,  "3.0 + 0");
+ucli% next
+double_adder.v, 22 :     wire s1 = operand1[63];
+ucli% next
+double_adder.v, 76 :     wire s_big_pre      = op1_bigger_exp ? s1 : s2;
+ucli% next
+double_adder.v, 77 :     wire s_small_pre    = op1_bigger_exp ? s2 : s1;
+ucli% next
+double_adder.v, 76 :     wire s_big_pre      = op1_bigger_exp ? s1 : s2;
+ucli% next
+double_adder.v, 96 :     wire s_small         = need_swap_on_equal_sub ? s1 : s_small_pre;
+ucli% finish
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 35000 ps
+CPU Time:      0.980 seconds;       Data structure size:   0.0Mb
+Sun Dec 21 16:44:39 2025
+CPU time: .872 seconds to compile + .874 seconds to elab + .584 seconds to link + 1.027 seconds in simulation

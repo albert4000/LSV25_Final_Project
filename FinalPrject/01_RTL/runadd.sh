@@ -1,0 +1,2 @@
+vcs -f rtl_add.f -full64 -R -debug_access+all +v2k +notimingcheck -sverilog | tee addsim.log #+define+tb0 
+vcs -f rtl_mul.f -full64 -R -debug_access+all +v2k +notimingcheck -sverilog | tee mulsim.log #+define+tb0 

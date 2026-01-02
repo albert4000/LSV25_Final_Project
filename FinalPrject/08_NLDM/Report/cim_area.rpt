@@ -1,0 +1,108 @@
+ 
+****************************************
+Report : area
+Design : cim
+Version: U-2022.12
+Date   : Fri Jan  2 00:40:41 2026
+****************************************
+
+Library(s) Used:
+
+    asap7sc7p5t_INVBUF_RVT_TT_nldm_211120 (File: /home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/09_NLDM_DB/asap7sc7p5t_INVBUF_RVT_TT_nldm_220122.db)
+    asap7sc7p5t_OA_RVT_TT_nldm_211120 (File: /home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/09_NLDM_DB/asap7sc7p5t_OA_RVT_TT_nldm_211120.db)
+    asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120 (File: /home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/09_NLDM_DB/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.db)
+    asap7sc7p5t_AO_RVT_TT_nldm_211120 (File: /home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/09_NLDM_DB/asap7sc7p5t_AO_RVT_TT_nldm_211120.db)
+    asap7sc7p5t_SEQ_RVT_TT_nldm_220123 (File: /home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/09_NLDM_DB/asap7sc7p5t_SEQ_RVT_TT_nldm_220123.db)
+
+Number of ports:                        16260
+Number of nets:                         95828
+Number of cells:                        76636
+Number of combinational cells:          71426
+Number of sequential cells:              5154
+Number of macros/black boxes:               0
+Number of buf/inv:                      18209
+Number of references:                      82
+
+Combinational area:               6600.832528
+Buf/Inv area:                      935.409069
+Noncombinational area:            1804.931072
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                  8405.763600
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area          Local cell area
+                                  ------------------  ---------------------------- 
+Hierarchical cell                 Absolute   Percent  Combi-     Noncombi-  Black-
+                                  Total      Total    national   national   boxes   Design
+--------------------------------  ---------  -------  ---------  ---------  ------  ---------------------------------------------------------------
+cim                               8405.7636    100.0  1115.2971  1292.6628  0.0000  cim
+add_588                              6.4444      0.1     6.4444     0.0000  0.0000  cim_DW01_add_0
+add_595                              4.0678      0.0     4.0678     0.0000  0.0000  cim_DW01_inc_0_DW01_inc_3
+r729                                 4.2428      0.1     4.2428     0.0000  0.0000  cim_DW01_inc_1_DW01_inc_4
+sub_585                              6.5902      0.1     6.5902     0.0000  0.0000  cim_DW01_sub_0
+u_adder_s1_1                       382.4626      4.6   198.3317    58.6116  0.0000  double_precision_fpu_adder_2stage_3
+u_adder_s1_1/add_104                28.0082      0.3    28.0082     0.0000  0.0000  double_precision_fpu_adder_2stage_3_DW01_add_16
+u_adder_s1_1/add_161                 2.2307      0.0     2.2307     0.0000  0.0000  double_precision_fpu_adder_2stage_3_DW01_inc_49_DW01_inc_204
+u_adder_s1_1/add_187                15.9214      0.2    15.9214     0.0000  0.0000  double_precision_fpu_adder_2stage_3_DW01_add_12
+u_adder_s1_1/gte_84                 14.8279      0.2    14.8279     0.0000  0.0000  double_precision_fpu_adder_2stage_3_DW_cmp_4
+u_adder_s1_1/sub_104                39.8034      0.5    39.8034     0.0000  0.0000  double_precision_fpu_adder_2stage_3_DW01_sub_4
+u_adder_s1_1/sub_31_C98             18.9103      0.2    18.9103     0.0000  0.0000  double_precision_fpu_adder_2stage_3_DW01_dec_1
+u_adder_s1_1/sub_96                  5.8174      0.1     5.8174     0.0000  0.0000  double_precision_fpu_adder_2stage_3_DW01_sub_8
+u_adder_s1_2                       380.6401      4.5   196.7571    58.6116  0.0000  double_precision_fpu_adder_2stage_2
+u_adder_s1_2/add_104                27.8770      0.3    27.8770     0.0000  0.0000  double_precision_fpu_adder_2stage_2_DW01_add_14
+u_adder_s1_2/add_161                 2.2307      0.0     2.2307     0.0000  0.0000  double_precision_fpu_adder_2stage_2_DW01_inc_49_DW01_inc_154
+u_adder_s1_2/add_187                15.6589      0.2    15.6589     0.0000  0.0000  double_precision_fpu_adder_2stage_2_DW01_add_13
+u_adder_s1_2/gte_84                 15.0320      0.2    15.0320     0.0000  0.0000  double_precision_fpu_adder_2stage_2_DW_cmp_4
+u_adder_s1_2/sub_104                39.8034      0.5    39.8034     0.0000  0.0000  double_precision_fpu_adder_2stage_2_DW01_sub_4
+u_adder_s1_2/sub_31_C98             18.9103      0.2    18.9103     0.0000  0.0000  double_precision_fpu_adder_2stage_2_DW01_dec_1
+u_adder_s1_2/sub_96                  5.7591      0.1     5.7591     0.0000  0.0000  double_precision_fpu_adder_2stage_2_DW01_sub_8
+u_adder_s2_1                       386.6324      4.6   202.9099    58.6116  0.0000  double_precision_fpu_adder_2stage_1
+u_adder_s2_1/add_104                27.7603      0.3    27.7603     0.0000  0.0000  double_precision_fpu_adder_2stage_1_DW01_add_14
+u_adder_s2_1/add_161                 2.2307      0.0     2.2307     0.0000  0.0000  double_precision_fpu_adder_2stage_1_DW01_inc_49_DW01_inc_104
+u_adder_s2_1/add_187                15.6152      0.2    15.6152     0.0000  0.0000  double_precision_fpu_adder_2stage_1_DW01_add_13
+u_adder_s2_1/gte_84                 15.0320      0.2    15.0320     0.0000  0.0000  double_precision_fpu_adder_2stage_1_DW_cmp_4
+u_adder_s2_1/sub_104                39.8034      0.5    39.8034     0.0000  0.0000  double_precision_fpu_adder_2stage_1_DW01_sub_4
+u_adder_s2_1/sub_31_C98             18.9103      0.2    18.9103     0.0000  0.0000  double_precision_fpu_adder_2stage_1_DW01_dec_1
+u_adder_s2_1/sub_96                  5.7591      0.1     5.7591     0.0000  0.0000  double_precision_fpu_adder_2stage_1_DW01_sub_8
+u_adder_s3_1                       385.7722      4.6   201.9476    58.6116  0.0000  double_precision_fpu_adder_2stage_0
+u_adder_s3_1/add_104                27.6728      0.3    27.6728     0.0000  0.0000  double_precision_fpu_adder_2stage_0_DW01_add_15
+u_adder_s3_1/add_161                 2.2307      0.0     2.2307     0.0000  0.0000  double_precision_fpu_adder_2stage_0_DW01_inc_49_DW01_inc_54
+u_adder_s3_1/add_187                15.1632      0.2    15.1632     0.0000  0.0000  double_precision_fpu_adder_2stage_0_DW01_add_14
+u_adder_s3_1/gte_84                 15.1195      0.2    15.1195     0.0000  0.0000  double_precision_fpu_adder_2stage_0_DW_cmp_4
+u_adder_s3_1/sub_104                39.8034      0.5    39.8034     0.0000  0.0000  double_precision_fpu_adder_2stage_0_DW01_sub_4
+u_adder_s3_1/sub_31_C98             18.9103      0.2    18.9103     0.0000  0.0000  double_precision_fpu_adder_2stage_0_DW01_dec_1
+u_adder_s3_1/sub_96                  6.3131      0.1     6.3131     0.0000  0.0000  double_precision_fpu_adder_2stage_0_DW01_sub_8
+u_div_s1_1                         873.0941     10.4    57.8389    54.8208  0.0000  double_precision_fpu_multiplier_2stage_0
+u_div_s1_1/add_0_root_sub_0_root_sub_44
+                                     3.4555      0.0     3.4555     0.0000  0.0000  double_precision_fpu_multiplier_2stage_0_DW01_add_2_DW01_add_23
+u_div_s1_1/add_106                  13.7344      0.2    13.7344     0.0000  0.0000  double_precision_fpu_multiplier_2stage_0_DW01_add_3
+u_div_s1_1/mult_41                 743.2447      8.8   743.2447     0.0000  0.0000  double_precision_fpu_multiplier_2stage_0_DW_mult_uns_1
+u_mul_s1_1                         887.2076     10.6    58.4075    55.0395  0.0000  double_precision_fpu_multiplier_2stage_4
+u_mul_s1_1/add_0_root_sub_0_root_sub_44
+                                     3.4555      0.0     3.4555     0.0000  0.0000  double_precision_fpu_multiplier_2stage_4_DW01_add_2_DW01_add_26
+u_mul_s1_1/add_106                  14.4634      0.2    14.4634     0.0000  0.0000  double_precision_fpu_multiplier_2stage_4_DW01_add_3
+u_mul_s1_1/mult_41                 755.8418      9.0   755.8418     0.0000  0.0000  double_precision_fpu_multiplier_2stage_4_DW_mult_uns_1
+u_mul_s1_2                         896.6263     10.7    57.8389    56.2788  0.0000  double_precision_fpu_multiplier_2stage_3
+u_mul_s1_2/add_0_root_sub_0_root_sub_44
+                                     3.4555      0.0     3.4555     0.0000  0.0000  double_precision_fpu_multiplier_2stage_3_DW01_add_2_DW01_add_25
+u_mul_s1_2/add_106                  13.8218      0.2    13.8218     0.0000  0.0000  double_precision_fpu_multiplier_2stage_3_DW01_add_3
+u_mul_s1_2/mult_41                 765.2313      9.1   765.2313     0.0000  0.0000  double_precision_fpu_multiplier_2stage_3_DW_mult_uns_1
+u_mul_s1_3                         887.0764     10.6    58.0721    54.8208  0.0000  double_precision_fpu_multiplier_2stage_2
+u_mul_s1_3/add_0_root_sub_0_root_sub_44
+                                     3.4555      0.0     3.4555     0.0000  0.0000  double_precision_fpu_multiplier_2stage_2_DW01_add_2_DW01_add_27
+u_mul_s1_3/add_106                  13.9385      0.2    13.9385     0.0000  0.0000  double_precision_fpu_multiplier_2stage_2_DW01_add_3
+u_mul_s1_3/mult_41                 756.7895      9.0   756.7895     0.0000  0.0000  double_precision_fpu_multiplier_2stage_2_DW_mult_uns_1
+u_mul_s1_4                         896.9470     10.7    58.3637    56.8620  0.0000  double_precision_fpu_multiplier_2stage_1
+u_mul_s1_4/add_0_root_sub_0_root_sub_44
+                                     3.4555      0.0     3.4555     0.0000  0.0000  double_precision_fpu_multiplier_2stage_1_DW01_add_2_DW01_add_24
+u_mul_s1_4/add_106                  14.2301      0.2    14.2301     0.0000  0.0000  double_precision_fpu_multiplier_2stage_1_DW01_add_3
+u_mul_s1_4/mult_41                 764.0357      9.1   764.0357     0.0000  0.0000  double_precision_fpu_multiplier_2stage_1_DW_mult_uns_1
+--------------------------------  ---------  -------  ---------  ---------  ------  ---------------------------------------------------------------
+Total                                                 6600.8325  1804.9311  0.0000
+
+1

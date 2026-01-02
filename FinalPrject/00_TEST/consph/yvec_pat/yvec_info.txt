@@ -1,0 +1,14 @@
+Source File: consph_s526_y_golden.mtx
+Total Elements: 83334
+Pattern: Interleaved (Index % 8)
+-----------------------------------------------------------------
+Filename                            | Pattern    | Count     
+-----------------------------------------------------------------
+consph_s526_y1.dat                  | i % 8 == 0 | 10417     
+consph_s526_y2.dat                  | i % 8 == 1 | 10417     
+consph_s526_y3.dat                  | i % 8 == 2 | 10417     
+consph_s526_y4.dat                  | i % 8 == 3 | 10417     
+consph_s526_y5.dat                  | i % 8 == 4 | 10417     
+consph_s526_y6.dat                  | i % 8 == 5 | 10417     
+consph_s526_y7.dat                  | i % 8 == 6 | 10416     
+consph_s526_y8.dat                  | i % 8 == 7 | 10416     

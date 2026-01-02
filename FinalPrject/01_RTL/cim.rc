@@ -1,0 +1,140 @@
+Magic 271485
+Revision Verdi_T-2022.06
+
+; Window Layout <x> <y> <width> <height> <signalwidth> <valuewidth>
+viewPort 0 0 1470 896 263 465
+
+; File list:
+; openDirFile [-d delimiter] [-s time_offset] [-rf auto_bus_rule_file] path_name file_name
+openDirFile -d / "" "/home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/01_RTL/cim.fsdb"
+
+; file time scale:
+; fileTimeScale ### s|ms|us|ns|ps
+
+; signal spacing:
+signalSpacing 5
+
+; windowTimeUnit is used for zoom, cursor & marker
+; waveform viewport range
+zoom 18799247402.187370 18802092043.368202
+cursor 21777015000.000000
+marker 0.000000
+
+; user define markers
+; userMarker time_pos marker_name color linestyle
+userMarker 21776715000 M1 ID_GREEN5 long_dashed
+
+; visible top row signal index
+top 0
+; marker line index
+markerPos 21
+
+; event list
+; addEvent event_name event_expression
+; curEvent event_name
+
+
+
+COMPLEX_EVENT_BEGIN
+
+
+COMPLEX_EVENT_END
+
+
+
+; toolbar current search type
+; curSTATUS search_type
+curSTATUS ByChange
+
+
+addGroup "G1"
+activeDirFile "" "/home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/01_RTL/cim.fsdb"
+addSignal -h 15 /test/u_cim/clk
+addSignal -h 15 -holdScope rst_n
+addSignal -h 15 -holdScope en
+addSignal -h 15 -holdScope finish
+addSignal -h 15 -UNSIGNED -UDEC /test/error[31:0]
+addSignal -h 15 -UNSIGNED -HEX /test/u_cim/sram_LCOL_raddr0[17:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope sram_LCOL_raddr1[17:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope sram_LCOL_raddr2[17:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope sram_LCOL_raddr3[17:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope sram_LVAL_raddr0[16:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope sram_LVAL_raddr1[16:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope sram_LVAL_raddr2[16:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope sram_LVAL_raddr3[16:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope sram_LVAL_raddr4[16:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope sram_LVAL_raddr5[16:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope sram_LVAL_raddr6[16:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope sram_LVAL_raddr7[16:0]
+addSignal -h 15 -holdScope LCOL_raddr[0:3]
+addSignal -h 15 -holdScope LCOL_raddr_nx[0:3]
+addSignal -h 15 -holdScope LVAL_raddr[0:3]
+addSignal -h 15 -holdScope LVAL_raddr_nx[0:3]
+addGroup "G2"
+addSignal -h 15 -UNSIGNED -UDEC /test/u_cim/state[4:0]
+addSignal -h 15 -holdScope flag_keep_b
+addSignal -h 15 -UNSIGNED -UDEC -holdScope cycle_cnt[19:0]
+addSignal -h 15 -UNSIGNED -UDEC -holdScope row_ptr[31:0]
+addSignal -h 15 -UNSIGNED -BIN -holdScope element_acc[31:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope same_bank_number[1:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope diff[19:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope mul_s1_1_in1[63:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope mul_s1_1_in2[63:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope mul_s1_2_in1[63:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope mul_s1_2_in2[63:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope mul_s1_3_in1[63:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope mul_s1_3_in2[63:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope mul_s1_4_in1[63:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope mul_s1_4_in2[63:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope mul_result_s1_1[63:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope mul_result_s1_2[63:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope mul_result_s1_3[63:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope mul_result_s1_4[63:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope add_result_s1_1[63:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope add_result_s1_2[63:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope add_result_s2_1[63:0]
+addSignal -lF -h 15 -UNSIGNED -HEX -holdScope b_data[63:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope add_result_s3_1[63:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope div_in[63:0]
+addSignal -h 15 -UNSIGNED -HEX -holdScope div_result[63:0]
+addGroup "G3"
+addGroup "G4"
+addGroup "G5"
+addGroup "G6"
+addSignal -h 15 -UNSIGNED -HEX /test/u_cim/sram_LR_raddr0[17:0]
+addGroup "G7"
+
+; getSignalForm Scope Hierarchy Status
+; active file of getSignalForm
+activeDirFile "" "/home/raid7_1/user14/r4k41021/LSV2025/FinalPrject/01_RTL/cim.fsdb"
+
+GETSIGNALFORM_SCOPE_HIERARCHY_BEGIN
+getSignalForm close
+
+"/test"
+"/test/sram_LCOL[0]"
+"/test/sram_LCOL[0]/u_sram_LCOL"
+"/test/sram_LR[0]"
+"/test/sram_LR[0]/u_sram_LR"
+"/test/u_cim"
+"/test/u_cim/u_adder_s3_1"
+"/test/u_cim/u_adder_s3_1/Unnamed_$double_adder_v_167"
+
+SCOPE_LIST_BEGIN
+"/test/"
+"/test"
+"/test/u_cim"
+"/test/sram_LR[0]"
+"/test/sram_LR[1]"
+"/test/sram_LD[58]"
+"/test/sram_LR[0]/u_sram_LR"
+"/test/sram_LVAL[4]"
+"/test/sram_LCOL[0]"
+"/test/sram_LCOL[0]/u_sram_LCOL"
+"/test/u_cim/u_adder_s3_1"
+"/test/u_cim/u_adder_s3_1/Unnamed_$double_adder_v_167"
+SCOPE_LIST_END
+
+GETSIGNALFORM_SCOPE_HIERARCHY_END
+
+

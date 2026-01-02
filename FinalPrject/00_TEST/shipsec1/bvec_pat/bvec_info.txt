@@ -1,0 +1,14 @@
+Source File: shipsec1_s526_b_input.mtx
+Total Elements: 140874
+Max Elements Per File: 131072
+-----------------------------------------------------------------
+Filename                            | Start_Idx  | Count     
+-----------------------------------------------------------------
+shipsec1_s526_b1.dat                | 0          | 131072    
+shipsec1_s526_b2.dat                | 131072     | 9802      
+shipsec1_s526_b3.dat                | 262144     | 0         
+shipsec1_s526_b4.dat                | 393216     | 0         
+shipsec1_s526_b5.dat                | 524288     | 0         
+shipsec1_s526_b6.dat                | 655360     | 0         
+shipsec1_s526_b7.dat                | 786432     | 0         
+shipsec1_s526_b8.dat                | 917504     | 0         

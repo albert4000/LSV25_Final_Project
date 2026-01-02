@@ -1,0 +1,393 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : double_precision_fpu_adder_2stage
+Version: U-2022.12
+Date   : Mon Dec 22 20:16:28 2025
+****************************************
+
+Operating Conditions: PVT_0P7V_25C   Library: asap7sc7p5t_INVBUF_RVT_TT_nldm_211120
+Wire Load Model Mode: top
+
+  Startpoint: operand1[58]
+              (input port clocked by clk)
+  Endpoint: mant_sum_ext_s1_reg[43]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  832.50     832.50 r
+  operand1[58] (in)                                       3.36     835.86 r
+  U1821/Y (INVx2_ASAP7_75t_R)                             5.28     841.14 f
+  U2780/Y (AOI22xp33_ASAP7_75t_R)                        15.06     856.20 r
+  U3316/Y (NAND3xp33_ASAP7_75t_R)                        14.93     871.14 f
+  U3317/Y (OAI211xp5_ASAP7_75t_R)                        16.80     887.94 r
+  U3319/Y (OAI311xp33_ASAP7_75t_R)                       26.00     913.93 f
+  U3230/Y (BUFx6f_ASAP7_75t_R)                           34.20     948.13 f
+  U2164/Y (INVx3_ASAP7_75t_R)                            11.05     959.18 r
+  U2236/Y (OAI22xp33_ASAP7_75t_R)                        15.15     974.33 f
+  sub_96/B[1] (double_precision_fpu_adder_2stage_DW01_sub_3)
+                                                          0.00     974.33 f
+  sub_96/U153/Y (INVx1_ASAP7_75t_R)                      14.28     988.60 r
+  sub_96/U148/Y (NOR2xp67_ASAP7_75t_R)                   16.86    1005.46 f
+  sub_96/U105/Y (INVx1_ASAP7_75t_R)                      10.05    1015.52 r
+  sub_96/U144/Y (NAND2xp33_ASAP7_75t_R)                  14.83    1030.34 f
+  sub_96/U170/Y (XOR2x2_ASAP7_75t_R)                     43.09    1073.43 r
+  sub_96/DIFF[1] (double_precision_fpu_adder_2stage_DW01_sub_3)
+                                                          0.00    1073.43 r
+  U1833/Y (INVx1_ASAP7_75t_R)                            13.74    1087.18 f
+  U1835/Y (NAND2x1_ASAP7_75t_R)                          24.68    1111.86 r
+  U1784/Y (INVx5_ASAP7_75t_R)                            28.53    1140.39 f
+  U2244/Y (AND2x2_ASAP7_75t_R)                           31.17    1171.56 f
+  U2026/Y (AND2x2_ASAP7_75t_R)                           19.59    1191.15 f
+  U2025/Y (AND2x2_ASAP7_75t_R)                           20.77    1211.92 f
+  sub_31_C98/A[9] (double_precision_fpu_adder_2stage_DW01_dec_1)
+                                                          0.00    1211.92 f
+  sub_31_C98/U414/Y (INVx1_ASAP7_75t_R)                  10.29    1222.21 r
+  sub_31_C98/U413/Y (NAND2x1_ASAP7_75t_R)                10.61    1232.83 f
+  sub_31_C98/U410/Y (NOR2x1_ASAP7_75t_R)                 15.06    1247.88 r
+  sub_31_C98/U392/Y (NAND2x1p5_ASAP7_75t_R)              11.45    1259.33 f
+  sub_31_C98/U494/Y (NOR2x1p5_ASAP7_75t_R)               16.83    1276.16 r
+  sub_31_C98/U604/Y (AND2x4_ASAP7_75t_R)                 26.65    1302.82 r
+  sub_31_C98/U435/Y (INVx5_ASAP7_75t_R)                  13.62    1316.43 f
+  sub_31_C98/U479/Y (NOR2xp67_ASAP7_75t_R)               14.84    1331.27 r
+  sub_31_C98/U477/Y (XOR2xp5_ASAP7_75t_R)                26.56    1357.83 r
+  sub_31_C98/SUM[37] (double_precision_fpu_adder_2stage_DW01_dec_1)
+                                                          0.00    1357.83 r
+  U3125/Y (AOI22xp5_ASAP7_75t_R)                         13.79    1371.62 f
+  U3887/Y (NAND2xp5_ASAP7_75t_R)                         15.66    1387.28 r
+  U3892/Y (NOR5xp2_ASAP7_75t_R)                          12.93    1400.22 f
+  U3288/Y (AOI31xp33_ASAP7_75t_R)                        21.88    1422.10 r
+  U3273/Y (BUFx3_ASAP7_75t_R)                            25.96    1448.06 r
+  sub_104/B[0] (double_precision_fpu_adder_2stage_DW01_sub_10)
+                                                          0.00    1448.06 r
+  sub_104/U839/Y (INVx3_ASAP7_75t_R)                     11.83    1459.89 f
+  sub_104/U1012/Y (INVx6_ASAP7_75t_R)                    20.62    1480.51 r
+  sub_104/U183/Y (OAI21xp5_ASAP7_75t_R)                  19.50    1500.01 f
+  sub_104/U1088/Y (XNOR2xp5_ASAP7_75t_R)                 24.42    1524.44 f
+  sub_104/DIFF[43] (double_precision_fpu_adder_2stage_DW01_sub_10)
+                                                          0.00    1524.44 f
+  U3911/Y (AOI222xp33_ASAP7_75t_R)                       21.95    1546.39 r
+  mant_sum_ext_s1_reg[43]/D (DFFHQNx1_ASAP7_75t_R)        0.00    1546.39 r
+  data arrival time                                               1546.39
+
+  clock clk (rise edge)                                1665.00    1665.00
+  clock network delay (ideal)                             0.00    1665.00
+  clock uncertainty                                    -100.00    1565.00
+  mant_sum_ext_s1_reg[43]/CLK (DFFHQNx1_ASAP7_75t_R)      0.00    1565.00 r
+  library setup time                                    -18.50    1546.50
+  data required time                                              1546.50
+  --------------------------------------------------------------------------
+  data required time                                              1546.50
+  data arrival time                                              -1546.39
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.11
+
+
+  Startpoint: operand1[58]
+              (input port clocked by clk)
+  Endpoint: mant_sum_ext_s1_reg[45]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  832.50     832.50 r
+  operand1[58] (in)                                       3.36     835.86 r
+  U1821/Y (INVx2_ASAP7_75t_R)                             5.28     841.14 f
+  U2780/Y (AOI22xp33_ASAP7_75t_R)                        15.06     856.20 r
+  U3316/Y (NAND3xp33_ASAP7_75t_R)                        14.93     871.14 f
+  U3317/Y (OAI211xp5_ASAP7_75t_R)                        16.80     887.94 r
+  U3319/Y (OAI311xp33_ASAP7_75t_R)                       26.00     913.93 f
+  U3230/Y (BUFx6f_ASAP7_75t_R)                           34.20     948.13 f
+  U2164/Y (INVx3_ASAP7_75t_R)                            11.05     959.18 r
+  U2236/Y (OAI22xp33_ASAP7_75t_R)                        15.15     974.33 f
+  sub_96/B[1] (double_precision_fpu_adder_2stage_DW01_sub_3)
+                                                          0.00     974.33 f
+  sub_96/U153/Y (INVx1_ASAP7_75t_R)                      14.28     988.60 r
+  sub_96/U148/Y (NOR2xp67_ASAP7_75t_R)                   16.86    1005.46 f
+  sub_96/U105/Y (INVx1_ASAP7_75t_R)                      10.05    1015.52 r
+  sub_96/U144/Y (NAND2xp33_ASAP7_75t_R)                  14.83    1030.34 f
+  sub_96/U170/Y (XOR2x2_ASAP7_75t_R)                     43.09    1073.43 r
+  sub_96/DIFF[1] (double_precision_fpu_adder_2stage_DW01_sub_3)
+                                                          0.00    1073.43 r
+  U1833/Y (INVx1_ASAP7_75t_R)                            13.74    1087.18 f
+  U1835/Y (NAND2x1_ASAP7_75t_R)                          24.68    1111.86 r
+  U1784/Y (INVx5_ASAP7_75t_R)                            28.53    1140.39 f
+  U2244/Y (AND2x2_ASAP7_75t_R)                           31.17    1171.56 f
+  U2026/Y (AND2x2_ASAP7_75t_R)                           19.59    1191.15 f
+  U2025/Y (AND2x2_ASAP7_75t_R)                           20.77    1211.92 f
+  sub_31_C98/A[9] (double_precision_fpu_adder_2stage_DW01_dec_1)
+                                                          0.00    1211.92 f
+  sub_31_C98/U414/Y (INVx1_ASAP7_75t_R)                  10.29    1222.21 r
+  sub_31_C98/U413/Y (NAND2x1_ASAP7_75t_R)                10.61    1232.83 f
+  sub_31_C98/U410/Y (NOR2x1_ASAP7_75t_R)                 15.06    1247.88 r
+  sub_31_C98/U392/Y (NAND2x1p5_ASAP7_75t_R)              11.45    1259.33 f
+  sub_31_C98/U494/Y (NOR2x1p5_ASAP7_75t_R)               16.83    1276.16 r
+  sub_31_C98/U604/Y (AND2x4_ASAP7_75t_R)                 26.65    1302.82 r
+  sub_31_C98/U435/Y (INVx5_ASAP7_75t_R)                  13.62    1316.43 f
+  sub_31_C98/U479/Y (NOR2xp67_ASAP7_75t_R)               14.84    1331.27 r
+  sub_31_C98/U477/Y (XOR2xp5_ASAP7_75t_R)                26.56    1357.83 r
+  sub_31_C98/SUM[37] (double_precision_fpu_adder_2stage_DW01_dec_1)
+                                                          0.00    1357.83 r
+  U3125/Y (AOI22xp5_ASAP7_75t_R)                         13.79    1371.62 f
+  U3887/Y (NAND2xp5_ASAP7_75t_R)                         15.66    1387.28 r
+  U3892/Y (NOR5xp2_ASAP7_75t_R)                          12.93    1400.22 f
+  U3288/Y (AOI31xp33_ASAP7_75t_R)                        21.88    1422.10 r
+  U3273/Y (BUFx3_ASAP7_75t_R)                            25.96    1448.06 r
+  sub_104/B[0] (double_precision_fpu_adder_2stage_DW01_sub_10)
+                                                          0.00    1448.06 r
+  sub_104/U839/Y (INVx3_ASAP7_75t_R)                     11.83    1459.89 f
+  sub_104/U1012/Y (INVx6_ASAP7_75t_R)                    20.62    1480.51 r
+  sub_104/U143/Y (OAI21xp5_ASAP7_75t_R)                  19.50    1500.01 f
+  sub_104/U1128/Y (XNOR2xp5_ASAP7_75t_R)                 24.42    1524.44 f
+  sub_104/DIFF[45] (double_precision_fpu_adder_2stage_DW01_sub_10)
+                                                          0.00    1524.44 f
+  U3934/Y (AOI222xp33_ASAP7_75t_R)                       21.95    1546.39 r
+  mant_sum_ext_s1_reg[45]/D (DFFHQNx1_ASAP7_75t_R)        0.00    1546.39 r
+  data arrival time                                               1546.39
+
+  clock clk (rise edge)                                1665.00    1665.00
+  clock network delay (ideal)                             0.00    1665.00
+  clock uncertainty                                    -100.00    1565.00
+  mant_sum_ext_s1_reg[45]/CLK (DFFHQNx1_ASAP7_75t_R)      0.00    1565.00 r
+  library setup time                                    -18.50    1546.50
+  data required time                                              1546.50
+  --------------------------------------------------------------------------
+  data required time                                              1546.50
+  data arrival time                                              -1546.39
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.11
+
+
+  Startpoint: operand1[58]
+              (input port clocked by clk)
+  Endpoint: mant_sum_ext_s1_reg[48]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  832.50     832.50 r
+  operand1[58] (in)                                       3.36     835.86 r
+  U1821/Y (INVx2_ASAP7_75t_R)                             5.28     841.14 f
+  U2780/Y (AOI22xp33_ASAP7_75t_R)                        15.06     856.20 r
+  U3316/Y (NAND3xp33_ASAP7_75t_R)                        14.93     871.14 f
+  U3317/Y (OAI211xp5_ASAP7_75t_R)                        16.80     887.94 r
+  U3319/Y (OAI311xp33_ASAP7_75t_R)                       26.00     913.93 f
+  U3230/Y (BUFx6f_ASAP7_75t_R)                           34.20     948.13 f
+  U2164/Y (INVx3_ASAP7_75t_R)                            11.05     959.18 r
+  U2236/Y (OAI22xp33_ASAP7_75t_R)                        15.15     974.33 f
+  sub_96/B[1] (double_precision_fpu_adder_2stage_DW01_sub_3)
+                                                          0.00     974.33 f
+  sub_96/U153/Y (INVx1_ASAP7_75t_R)                      14.28     988.60 r
+  sub_96/U148/Y (NOR2xp67_ASAP7_75t_R)                   16.86    1005.46 f
+  sub_96/U105/Y (INVx1_ASAP7_75t_R)                      10.05    1015.52 r
+  sub_96/U144/Y (NAND2xp33_ASAP7_75t_R)                  14.83    1030.34 f
+  sub_96/U170/Y (XOR2x2_ASAP7_75t_R)                     43.09    1073.43 r
+  sub_96/DIFF[1] (double_precision_fpu_adder_2stage_DW01_sub_3)
+                                                          0.00    1073.43 r
+  U1833/Y (INVx1_ASAP7_75t_R)                            13.74    1087.18 f
+  U1835/Y (NAND2x1_ASAP7_75t_R)                          24.68    1111.86 r
+  U1784/Y (INVx5_ASAP7_75t_R)                            28.53    1140.39 f
+  U2244/Y (AND2x2_ASAP7_75t_R)                           31.17    1171.56 f
+  U2026/Y (AND2x2_ASAP7_75t_R)                           19.59    1191.15 f
+  U2025/Y (AND2x2_ASAP7_75t_R)                           20.77    1211.92 f
+  sub_31_C98/A[9] (double_precision_fpu_adder_2stage_DW01_dec_1)
+                                                          0.00    1211.92 f
+  sub_31_C98/U414/Y (INVx1_ASAP7_75t_R)                  10.29    1222.21 r
+  sub_31_C98/U413/Y (NAND2x1_ASAP7_75t_R)                10.61    1232.83 f
+  sub_31_C98/U410/Y (NOR2x1_ASAP7_75t_R)                 15.06    1247.88 r
+  sub_31_C98/U392/Y (NAND2x1p5_ASAP7_75t_R)              11.45    1259.33 f
+  sub_31_C98/U494/Y (NOR2x1p5_ASAP7_75t_R)               16.83    1276.16 r
+  sub_31_C98/U604/Y (AND2x4_ASAP7_75t_R)                 26.65    1302.82 r
+  sub_31_C98/U435/Y (INVx5_ASAP7_75t_R)                  13.62    1316.43 f
+  sub_31_C98/U479/Y (NOR2xp67_ASAP7_75t_R)               14.84    1331.27 r
+  sub_31_C98/U477/Y (XOR2xp5_ASAP7_75t_R)                26.56    1357.83 r
+  sub_31_C98/SUM[37] (double_precision_fpu_adder_2stage_DW01_dec_1)
+                                                          0.00    1357.83 r
+  U3125/Y (AOI22xp5_ASAP7_75t_R)                         13.79    1371.62 f
+  U3887/Y (NAND2xp5_ASAP7_75t_R)                         15.66    1387.28 r
+  U3892/Y (NOR5xp2_ASAP7_75t_R)                          12.93    1400.22 f
+  U3288/Y (AOI31xp33_ASAP7_75t_R)                        21.88    1422.10 r
+  U3273/Y (BUFx3_ASAP7_75t_R)                            25.96    1448.06 r
+  sub_104/B[0] (double_precision_fpu_adder_2stage_DW01_sub_10)
+                                                          0.00    1448.06 r
+  sub_104/U839/Y (INVx3_ASAP7_75t_R)                     11.83    1459.89 f
+  sub_104/U1220/Y (AOI21x1_ASAP7_75t_R)                  20.10    1479.99 r
+  sub_104/U97/Y (OAI21xp5_ASAP7_75t_R)                   19.47    1499.46 f
+  sub_104/U1197/Y (XNOR2xp5_ASAP7_75t_R)                 24.76    1524.23 f
+  sub_104/DIFF[48] (double_precision_fpu_adder_2stage_DW01_sub_10)
+                                                          0.00    1524.23 f
+  U3933/Y (AOI222xp33_ASAP7_75t_R)                       21.97    1546.20 r
+  mant_sum_ext_s1_reg[48]/D (DFFHQNx1_ASAP7_75t_R)        0.00    1546.20 r
+  data arrival time                                               1546.20
+
+  clock clk (rise edge)                                1665.00    1665.00
+  clock network delay (ideal)                             0.00    1665.00
+  clock uncertainty                                    -100.00    1565.00
+  mant_sum_ext_s1_reg[48]/CLK (DFFHQNx1_ASAP7_75t_R)      0.00    1565.00 r
+  library setup time                                    -18.50    1546.50
+  data required time                                              1546.50
+  --------------------------------------------------------------------------
+  data required time                                              1546.50
+  data arrival time                                              -1546.20
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.31
+
+
+  Startpoint: mant_sum_ext_s1_reg[49]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: ovf_udf (output port clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  mant_sum_ext_s1_reg[49]/CLK (DFFHQNx1_ASAP7_75t_R)      0.00       0.00 r
+  mant_sum_ext_s1_reg[49]/QN (DFFHQNx1_ASAP7_75t_R)      71.03      71.03 f
+  U2099/Y (OR2x2_ASAP7_75t_R)                            32.30     103.33 f
+  U2100/Y (OR2x2_ASAP7_75t_R)                            23.60     126.93 f
+  U4027/Y (OAI311xp33_ASAP7_75t_R)                       25.25     152.18 r
+  U4028/Y (XNOR2xp5_ASAP7_75t_R)                         23.03     175.22 r
+  U3097/Y (NOR2xp33_ASAP7_75t_R)                         17.00     192.21 f
+  U3083/Y (BUFx3_ASAP7_75t_R)                            25.73     217.94 f
+  U4031/SN (FAx1_ASAP7_75t_R)                            27.62     245.56 r
+  U3214/Y (NOR2xp33_ASAP7_75t_R)                         24.16     269.72 f
+  U1690/Y (NAND2x1_ASAP7_75t_R)                          21.62     291.33 r
+  U2186/Y (NAND2x1p5_ASAP7_75t_R)                        17.39     308.72 f
+  U2059/Y (INVx3_ASAP7_75t_R)                            14.35     323.07 r
+  U3156/Y (NAND2x1p5_ASAP7_75t_R)                        13.65     336.72 f
+  U3155/Y (BUFx12f_ASAP7_75t_R)                          24.97     361.69 f
+  U2008/Y (INVx5_ASAP7_75t_R)                            11.66     373.35 r
+  U1838/Y (NAND2xp5_ASAP7_75t_R)                         20.49     393.84 f
+  U1734/Y (NAND2x1p5_ASAP7_75t_R)                        23.89     417.73 r
+  U1735/Y (INVx2_ASAP7_75t_R)                             9.45     427.18 f
+  U1980/Y (OAI22xp5_ASAP7_75t_R)                         14.13     441.31 r
+  U4116/Y (NAND2xp5_ASAP7_75t_R)                         14.22     455.53 f
+  U4379/Y (OR3x1_ASAP7_75t_R)                            29.92     485.44 f
+  U4381/Y (NAND3xp33_ASAP7_75t_R)                        12.71     498.15 r
+  add_187/A[18] (double_precision_fpu_adder_2stage_DW01_add_12)
+                                                          0.00     498.15 r
+  add_187/U437/Y (INVx1_ASAP7_75t_R)                     12.94     511.09 f
+  add_187/U379/Y (NOR2x1_ASAP7_75t_R)                    13.12     524.21 r
+  add_187/U271/Y (NAND2xp5_ASAP7_75t_R)                  15.12     539.33 f
+  add_187/U268/Y (NOR2x1_ASAP7_75t_R)                    12.99     552.33 r
+  add_187/U123/Y (NAND2xp5_ASAP7_75t_R)                  13.88     566.20 f
+  add_187/U404/Y (NOR2x1_ASAP7_75t_R)                    16.38     582.58 r
+  add_187/U331/Y (NAND2x1p5_ASAP7_75t_R)                 13.42     596.00 f
+  add_187/U330/Y (NOR2x2_ASAP7_75t_R)                    19.75     615.75 r
+  add_187/SUM[53] (double_precision_fpu_adder_2stage_DW01_add_12)
+                                                          0.00     615.75 r
+  U4476/Y (NAND3xp33_ASAP7_75t_R)                        26.76     642.51 f
+  U4477/Y (NAND2xp5_ASAP7_75t_R)                         23.40     665.91 r
+  U2422/Y (AND2x2_ASAP7_75t_R)                           25.71     691.62 r
+  U4525/Y (NAND5xp2_ASAP7_75t_R)                         19.78     711.40 f
+  U4538/Y (OAI331xp33_ASAP7_75t_R)                       20.75     732.15 r
+  ovf_udf (out)                                           0.00     732.15 r
+  data arrival time                                                732.15
+
+  clock clk (rise edge)                                1665.00    1665.00
+  clock network delay (ideal)                             0.00    1665.00
+  clock uncertainty                                    -100.00    1565.00
+  output external delay                                -832.50     732.50
+  data required time                                               732.50
+  --------------------------------------------------------------------------
+  data required time                                               732.50
+  data arrival time                                               -732.15
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.35
+
+
+  Startpoint: operand1[61]
+              (input port clocked by clk)
+  Endpoint: mant_sum_ext_s1_reg[39]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  832.50     832.50 f
+  operand1[61] (in)                                       2.74     835.24 f
+  U2158/Y (XOR2x1_ASAP7_75t_R)                           23.76     859.00 f
+  U2156/Y (NOR3x1_ASAP7_75t_R)                           12.52     871.53 r
+  U3317/Y (OAI211xp5_ASAP7_75t_R)                        16.71     888.24 f
+  U3319/Y (OAI311xp33_ASAP7_75t_R)                       21.25     909.49 r
+  U3230/Y (BUFx6f_ASAP7_75t_R)                           35.65     945.13 r
+  U2164/Y (INVx3_ASAP7_75t_R)                            10.23     955.37 f
+  U2236/Y (OAI22xp33_ASAP7_75t_R)                        16.91     972.27 r
+  sub_96/B[1] (double_precision_fpu_adder_2stage_DW01_sub_3)
+                                                          0.00     972.27 r
+  sub_96/U153/Y (INVx1_ASAP7_75t_R)                      14.55     986.82 f
+  sub_96/U87/Y (NAND2xp5_ASAP7_75t_R)                    18.55    1005.37 r
+  sub_96/U164/Y (OAI21x1_ASAP7_75t_R)                    16.63    1022.00 f
+  sub_96/U169/Y (AOI21x1_ASAP7_75t_R)                    19.60    1041.60 r
+  sub_96/U143/Y (INVx2_ASAP7_75t_R)                      13.21    1054.81 f
+  sub_96/U161/Y (AOI21xp5_ASAP7_75t_R)                   21.62    1076.42 r
+  sub_96/U134/Y (XNOR2x1_ASAP7_75t_R)                    31.75    1108.17 r
+  sub_96/DIFF[7] (double_precision_fpu_adder_2stage_DW01_sub_3)
+                                                          0.00    1108.17 r
+  U2215/Y (NOR3x1_ASAP7_75t_R)                           21.15    1129.32 f
+  U1837/Y (AND2x2_ASAP7_75t_R)                           25.22    1154.54 f
+  U2286/Y (AND2x4_ASAP7_75t_R)                           19.16    1173.70 f
+  U2134/Y (AND2x4_ASAP7_75t_R)                           19.44    1193.14 f
+  U2113/Y (BUFx12f_ASAP7_75t_R)                          20.09    1213.23 f
+  U1733/Y (INVx11_ASAP7_75t_R)                           11.14    1224.37 r
+  U3290/Y (NAND3x2_ASAP7_75t_R)                          19.03    1243.41 f
+  U3191/Y (NOR3xp33_ASAP7_75t_R)                         22.48    1265.89 r
+  U3754/Y (OAI211xp5_ASAP7_75t_R)                        20.46    1286.35 f
+  U3755/Y (OAI221xp5_ASAP7_75t_R)                        23.07    1309.42 r
+  sub_104/B[10] (double_precision_fpu_adder_2stage_DW01_sub_10)
+                                                          0.00    1309.42 r
+  sub_104/U840/Y (INVx2_ASAP7_75t_R)                     15.73    1325.15 f
+  sub_104/U999/Y (NOR2x1_ASAP7_75t_R)                    11.27    1336.42 r
+  sub_104/U869/Y (INVx1_ASAP7_75t_R)                     12.57    1348.99 f
+  sub_104/U651/Y (AOI21xp5_ASAP7_75t_R)                  20.32    1369.30 r
+  sub_104/U997/Y (OAI21x1_ASAP7_75t_R)                   14.54    1383.85 f
+  sub_104/U1007/Y (AOI21x1_ASAP7_75t_R)                  15.41    1399.26 r
+  sub_104/U1172/Y (OAI21x1_ASAP7_75t_R)                  16.06    1415.32 f
+  sub_104/U1159/Y (AOI21x1_ASAP7_75t_R)                  19.61    1434.93 r
+  sub_104/U1218/Y (INVx2_ASAP7_75t_R)                    12.94    1447.87 f
+  sub_104/U824/Y (BUFx4f_ASAP7_75t_R)                    22.01    1469.88 f
+  sub_104/U1183/Y (AOI21xp33_ASAP7_75t_R)                15.66    1485.54 r
+  sub_104/U257/Y (OAI21xp5_ASAP7_75t_R)                  16.46    1502.00 f
+  sub_104/U1079/Y (XNOR2xp5_ASAP7_75t_R)                 24.14    1526.14 f
+  sub_104/DIFF[39] (double_precision_fpu_adder_2stage_DW01_sub_10)
+                                                          0.00    1526.14 f
+  U2577/Y (AOI221xp5_ASAP7_75t_R)                        21.06    1547.21 r
+  mant_sum_ext_s1_reg[39]/D (DFFHQNx1_ASAP7_75t_R)        0.00    1547.21 r
+  data arrival time                                               1547.21
+
+  clock clk (rise edge)                                1665.00    1665.00
+  clock network delay (ideal)                             0.00    1665.00
+  clock uncertainty                                    -100.00    1565.00
+  mant_sum_ext_s1_reg[39]/CLK (DFFHQNx1_ASAP7_75t_R)      0.00    1565.00 r
+  library setup time                                    -17.31    1547.69
+  data required time                                              1547.69
+  --------------------------------------------------------------------------
+  data required time                                              1547.69
+  data arrival time                                              -1547.21
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.49
+
+
+1

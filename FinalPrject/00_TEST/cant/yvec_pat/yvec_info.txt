@@ -1,0 +1,14 @@
+Source File: cant_s526_y_golden.mtx
+Total Elements: 62451
+Pattern: Interleaved (Index % 8)
+-----------------------------------------------------------------
+Filename                            | Pattern    | Count     
+-----------------------------------------------------------------
+cant_s526_y1.dat                    | i % 8 == 0 | 7807      
+cant_s526_y2.dat                    | i % 8 == 1 | 7807      
+cant_s526_y3.dat                    | i % 8 == 2 | 7807      
+cant_s526_y4.dat                    | i % 8 == 3 | 7806      
+cant_s526_y5.dat                    | i % 8 == 4 | 7806      
+cant_s526_y6.dat                    | i % 8 == 5 | 7806      
+cant_s526_y7.dat                    | i % 8 == 6 | 7806      
+cant_s526_y8.dat                    | i % 8 == 7 | 7806      

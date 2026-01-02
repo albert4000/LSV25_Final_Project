@@ -1,0 +1,14 @@
+Source File: offshore_s526_y_golden.mtx
+Total Elements: 259789
+Pattern: Interleaved (Index % 8)
+-----------------------------------------------------------------
+Filename                            | Pattern    | Count     
+-----------------------------------------------------------------
+offshore_s526_y1.dat                | i % 8 == 0 | 32474     
+offshore_s526_y2.dat                | i % 8 == 1 | 32474     
+offshore_s526_y3.dat                | i % 8 == 2 | 32474     
+offshore_s526_y4.dat                | i % 8 == 3 | 32474     
+offshore_s526_y5.dat                | i % 8 == 4 | 32474     
+offshore_s526_y6.dat                | i % 8 == 5 | 32473     
+offshore_s526_y7.dat                | i % 8 == 6 | 32473     
+offshore_s526_y8.dat                | i % 8 == 7 | 32473     

@@ -1,0 +1,14 @@
+Source File: tmt_sym_s526_b_input.mtx
+Total Elements: 726713
+Max Elements Per File: 131072
+-----------------------------------------------------------------
+Filename                            | Start_Idx  | Count     
+-----------------------------------------------------------------
+tmt_sym_s526_b1.dat                 | 0          | 131072    
+tmt_sym_s526_b2.dat                 | 131072     | 131072    
+tmt_sym_s526_b3.dat                 | 262144     | 131072    
+tmt_sym_s526_b4.dat                 | 393216     | 131072    
+tmt_sym_s526_b5.dat                 | 524288     | 131072    
+tmt_sym_s526_b6.dat                 | 655360     | 71353     
+tmt_sym_s526_b7.dat                 | 786432     | 0         
+tmt_sym_s526_b8.dat                 | 917504     | 0         

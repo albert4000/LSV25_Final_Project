@@ -1,0 +1,319 @@
+Information: Updating design information... (UID-85)
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 5
+Design : double_precision_fpu_multiplier_2stage
+Version: U-2022.12
+Date   : Mon Dec 22 20:06:26 2025
+****************************************
+
+Operating Conditions: PVT_0P7V_25C   Library: asap7sc7p5t_INVBUF_RVT_TT_nldm_211120
+Wire Load Model Mode: top
+
+  Startpoint: operand1[23]
+              (input port clocked by clk)
+  Endpoint: mprod_s1_reg[90]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  832.50     832.50 r
+  operand1[23] (in)                                       3.12     835.62 r
+  mult_41/a[23] (double_precision_fpu_multiplier_2stage_DW_mult_uns_1)
+                                                          0.00     835.62 r
+  mult_41/U7734/Y (INVx3_ASAP7_75t_R)                     7.31     842.92 f
+  mult_41/U7547/Y (INVx6_ASAP7_75t_R)                    14.70     857.62 r
+  mult_41/U7570/Y (XOR2xp5_ASAP7_75t_R)                  32.29     889.91 r
+  mult_41/U7587/Y (AND2x2_ASAP7_75t_R)                   28.75     918.66 r
+  mult_41/U8440/Y (BUFx2_ASAP7_75t_R)                    19.60     938.26 r
+  mult_41/U7838/Y (INVx2_ASAP7_75t_R)                    17.39     955.65 f
+  mult_41/U9008/Y (OAI22xp5_ASAP7_75t_R)                 28.45     984.10 r
+  mult_41/U3242/SN (FAx1_ASAP7_75t_R)                    47.40    1031.50 f
+  mult_41/U7096/Y (BUFx3_ASAP7_75t_R)                    26.35    1057.85 f
+  mult_41/U3231/CON (FAx1_ASAP7_75t_R)                   28.29    1086.13 r
+  mult_41/U3205/CON (FAx1_ASAP7_75t_R)                   25.89    1112.02 f
+  mult_41/U11836/Y (INVx1_ASAP7_75t_R)                   21.00    1133.02 r
+  mult_41/U3177/CON (FAx1_ASAP7_75t_R)                   26.73    1159.75 f
+  mult_41/U3153/CON (FAx1_ASAP7_75t_R)                   39.11    1198.87 r
+  mult_41/U3122/SN (FAx1_ASAP7_75t_R)                    48.67    1247.54 f
+  mult_41/U8790/Y (INVx1_ASAP7_75t_R)                    13.47    1261.01 r
+  mult_41/U8076/Y (INVx1_ASAP7_75t_R)                    11.88    1272.89 f
+  mult_41/U3120/SN (FAx1_ASAP7_75t_R)                    39.64    1312.53 r
+  mult_41/U7981/Y (NOR2xp33_ASAP7_75t_R)                 24.26    1336.80 f
+  mult_41/U8019/Y (NOR2xp33_ASAP7_75t_R)                 24.11    1360.91 r
+  mult_41/U9331/Y (AOI21xp5_ASAP7_75t_R)                 22.07    1382.98 f
+  mult_41/U1346/Y (OAI21xp5_ASAP7_75t_R)                 15.90    1398.88 r
+  mult_41/U7631/Y (AOI21xp5_ASAP7_75t_R)                 13.60    1412.48 f
+  mult_41/U11606/Y (OAI21xp5_ASAP7_75t_R)                20.46    1432.95 r
+  mult_41/U11610/Y (AOI21x1_ASAP7_75t_R)                 17.09    1450.04 f
+  mult_41/U9470/Y (OAI21x1_ASAP7_75t_R)                  16.47    1466.51 r
+  mult_41/U9320/Y (BUFx6f_ASAP7_75t_R)                   25.17    1491.68 r
+  mult_41/U649/Y (AOI21xp5_ASAP7_75t_R)                  14.55    1506.22 f
+  mult_41/U11597/Y (XOR2xp5_ASAP7_75t_R)                 23.52    1529.74 f
+  mult_41/product[90] (double_precision_fpu_multiplier_2stage_DW_mult_uns_1)
+                                                          0.00    1529.74 f
+  U966/Y (AOI22xp33_ASAP7_75t_R)                         18.48    1548.23 r
+  mprod_s1_reg[90]/D (DFFHQNx1_ASAP7_75t_R)               0.00    1548.23 r
+  data arrival time                                               1548.23
+
+  clock clk (rise edge)                                1665.00    1665.00
+  clock network delay (ideal)                             0.00    1665.00
+  clock uncertainty                                    -100.00    1565.00
+  mprod_s1_reg[90]/CLK (DFFHQNx1_ASAP7_75t_R)             0.00    1565.00 r
+  library setup time                                    -16.77    1548.23
+  data required time                                              1548.23
+  --------------------------------------------------------------------------
+  data required time                                              1548.23
+  data arrival time                                              -1548.23
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.01
+
+
+  Startpoint: operand1[49]
+              (input port clocked by clk)
+  Endpoint: mprod_s1_reg[97]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  832.50     832.50 f
+  operand1[49] (in)                                       2.82     835.32 f
+  mult_41/a[49] (double_precision_fpu_multiplier_2stage_DW_mult_uns_1)
+                                                          0.00     835.32 f
+  mult_41/U11412/Y (INVx4_ASAP7_75t_R)                    5.27     840.59 r
+  mult_41/U8809/Y (BUFx6f_ASAP7_75t_R)                   15.31     855.90 r
+  mult_41/U8159/Y (INVxp33_ASAP7_75t_R)                  10.90     866.80 f
+  mult_41/U7891/Y (BUFx2_ASAP7_75t_R)                    36.43     903.22 f
+  mult_41/U10357/Y (XNOR2xp5_ASAP7_75t_R)                35.50     938.73 f
+  mult_41/U9346/Y (OAI22x1_ASAP7_75t_R)                  23.66     962.39 r
+  mult_41/U2752/SN (FAx1_ASAP7_75t_R)                    71.12    1033.51 f
+  mult_41/U2738/CON (FAx1_ASAP7_75t_R)                   30.05    1063.57 r
+  mult_41/U2738/SN (FAx1_ASAP7_75t_R)                    15.75    1079.32 f
+  mult_41/U8102/Y (INVxp67_ASAP7_75t_R)                  15.01    1094.33 r
+  mult_41/U8382/Y (INVx1_ASAP7_75t_R)                    12.50    1106.83 f
+  mult_41/U2732/SN (FAx1_ASAP7_75t_R)                    50.88    1157.70 r
+  mult_41/U2726/SN (FAx1_ASAP7_75t_R)                    72.81    1230.51 f
+  mult_41/U2723/SN (FAx1_ASAP7_75t_R)                    44.26    1274.78 f
+  mult_41/U11278/Y (INVxp67_ASAP7_75t_R)                 15.13    1289.90 r
+  mult_41/U11279/Y (INVx1_ASAP7_75t_R)                   12.54    1302.45 f
+  mult_41/U2722/SN (FAx1_ASAP7_75t_R)                    48.88    1351.32 f
+  mult_41/U11282/Y (NOR2xp67_ASAP7_75t_R)                26.61    1377.94 r
+  mult_41/U11260/Y (NOR2x1_ASAP7_75t_R)                  22.80    1400.74 f
+  mult_41/U8023/Y (NAND2x1_ASAP7_75t_R)                  21.84    1422.57 r
+  mult_41/U9350/Y (NOR2x1_ASAP7_75t_R)                   16.57    1439.15 f
+  mult_41/U11610/Y (AOI21x1_ASAP7_75t_R)                 18.49    1457.63 r
+  mult_41/U9470/Y (OAI21x1_ASAP7_75t_R)                  13.88    1471.51 f
+  mult_41/U9320/Y (BUFx6f_ASAP7_75t_R)                   25.37    1496.88 f
+  mult_41/U11566/Y (AOI21xp5_ASAP7_75t_R)                17.33    1514.20 r
+  mult_41/U11584/Y (XOR2xp5_ASAP7_75t_R)                 15.50    1529.70 f
+  mult_41/product[97] (double_precision_fpu_multiplier_2stage_DW_mult_uns_1)
+                                                          0.00    1529.70 f
+  U970/Y (AOI22xp5_ASAP7_75t_R)                          17.23    1546.94 r
+  mprod_s1_reg[97]/D (DFFHQNx2_ASAP7_75t_R)               0.00    1546.94 r
+  data arrival time                                               1546.94
+
+  clock clk (rise edge)                                1665.00    1665.00
+  clock network delay (ideal)                             0.00    1665.00
+  clock uncertainty                                    -100.00    1565.00
+  mprod_s1_reg[97]/CLK (DFFHQNx2_ASAP7_75t_R)             0.00    1565.00 r
+  library setup time                                    -18.00    1547.00
+  data required time                                              1547.00
+  --------------------------------------------------------------------------
+  data required time                                              1547.00
+  data arrival time                                              -1546.94
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.07
+
+
+  Startpoint: operand1[49]
+              (input port clocked by clk)
+  Endpoint: mprod_s1_reg[104]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  832.50     832.50 f
+  operand1[49] (in)                                       2.82     835.32 f
+  mult_41/a[49] (double_precision_fpu_multiplier_2stage_DW_mult_uns_1)
+                                                          0.00     835.32 f
+  mult_41/U11412/Y (INVx4_ASAP7_75t_R)                    5.27     840.59 r
+  mult_41/U8809/Y (BUFx6f_ASAP7_75t_R)                   15.31     855.90 r
+  mult_41/U8159/Y (INVxp33_ASAP7_75t_R)                  10.90     866.80 f
+  mult_41/U7891/Y (BUFx2_ASAP7_75t_R)                    36.43     903.22 f
+  mult_41/U10357/Y (XNOR2xp5_ASAP7_75t_R)                35.50     938.73 f
+  mult_41/U9346/Y (OAI22x1_ASAP7_75t_R)                  23.66     962.39 r
+  mult_41/U2752/SN (FAx1_ASAP7_75t_R)                    71.12    1033.51 f
+  mult_41/U2738/CON (FAx1_ASAP7_75t_R)                   30.05    1063.57 r
+  mult_41/U2738/SN (FAx1_ASAP7_75t_R)                    15.75    1079.32 f
+  mult_41/U8102/Y (INVxp67_ASAP7_75t_R)                  15.01    1094.33 r
+  mult_41/U8382/Y (INVx1_ASAP7_75t_R)                    12.50    1106.83 f
+  mult_41/U2732/SN (FAx1_ASAP7_75t_R)                    50.88    1157.70 r
+  mult_41/U2726/SN (FAx1_ASAP7_75t_R)                    72.81    1230.51 f
+  mult_41/U2723/SN (FAx1_ASAP7_75t_R)                    44.26    1274.78 f
+  mult_41/U11278/Y (INVxp67_ASAP7_75t_R)                 15.13    1289.90 r
+  mult_41/U11279/Y (INVx1_ASAP7_75t_R)                   12.54    1302.45 f
+  mult_41/U2722/SN (FAx1_ASAP7_75t_R)                    48.88    1351.32 f
+  mult_41/U11282/Y (NOR2xp67_ASAP7_75t_R)                26.61    1377.94 r
+  mult_41/U11260/Y (NOR2x1_ASAP7_75t_R)                  22.80    1400.74 f
+  mult_41/U8023/Y (NAND2x1_ASAP7_75t_R)                  21.84    1422.57 r
+  mult_41/U9350/Y (NOR2x1_ASAP7_75t_R)                   16.57    1439.15 f
+  mult_41/U11610/Y (AOI21x1_ASAP7_75t_R)                 18.49    1457.63 r
+  mult_41/U9470/Y (OAI21x1_ASAP7_75t_R)                  13.88    1471.51 f
+  mult_41/U9320/Y (BUFx6f_ASAP7_75t_R)                   25.37    1496.88 f
+  mult_41/U457/Y (AOI21xp5_ASAP7_75t_R)                  17.33    1514.20 r
+  mult_41/U11621/Y (XOR2xp5_ASAP7_75t_R)                 14.46    1528.66 f
+  mult_41/product[104] (double_precision_fpu_multiplier_2stage_DW_mult_uns_1)
+                                                          0.00    1528.66 f
+  U968/Y (AOI22xp33_ASAP7_75t_R)                         19.38    1548.04 r
+  mprod_s1_reg[104]/D (DFFHQNx1_ASAP7_75t_R)              0.00    1548.04 r
+  data arrival time                                               1548.04
+
+  clock clk (rise edge)                                1665.00    1665.00
+  clock network delay (ideal)                             0.00    1665.00
+  clock uncertainty                                    -100.00    1565.00
+  mprod_s1_reg[104]/CLK (DFFHQNx1_ASAP7_75t_R)            0.00    1565.00 r
+  library setup time                                    -16.75    1548.25
+  data required time                                              1548.25
+  --------------------------------------------------------------------------
+  data required time                                              1548.25
+  data arrival time                                              -1548.04
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.21
+
+
+  Startpoint: operand1[49]
+              (input port clocked by clk)
+  Endpoint: mprod_s1_reg[89]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  832.50     832.50 f
+  operand1[49] (in)                                       2.82     835.32 f
+  mult_41/a[49] (double_precision_fpu_multiplier_2stage_DW_mult_uns_1)
+                                                          0.00     835.32 f
+  mult_41/U11412/Y (INVx4_ASAP7_75t_R)                    5.27     840.59 r
+  mult_41/U8809/Y (BUFx6f_ASAP7_75t_R)                   15.31     855.90 r
+  mult_41/U8159/Y (INVxp33_ASAP7_75t_R)                  10.90     866.80 f
+  mult_41/U7891/Y (BUFx2_ASAP7_75t_R)                    36.43     903.22 f
+  mult_41/U10357/Y (XNOR2xp5_ASAP7_75t_R)                35.50     938.73 f
+  mult_41/U9346/Y (OAI22x1_ASAP7_75t_R)                  23.66     962.39 r
+  mult_41/U2752/SN (FAx1_ASAP7_75t_R)                    71.12    1033.51 f
+  mult_41/U2738/CON (FAx1_ASAP7_75t_R)                   30.05    1063.57 r
+  mult_41/U2738/SN (FAx1_ASAP7_75t_R)                    15.75    1079.32 f
+  mult_41/U8102/Y (INVxp67_ASAP7_75t_R)                  15.01    1094.33 r
+  mult_41/U8382/Y (INVx1_ASAP7_75t_R)                    12.50    1106.83 f
+  mult_41/U2732/SN (FAx1_ASAP7_75t_R)                    50.88    1157.70 r
+  mult_41/U2726/SN (FAx1_ASAP7_75t_R)                    72.81    1230.51 f
+  mult_41/U2723/SN (FAx1_ASAP7_75t_R)                    44.26    1274.78 f
+  mult_41/U11278/Y (INVxp67_ASAP7_75t_R)                 15.13    1289.90 r
+  mult_41/U11279/Y (INVx1_ASAP7_75t_R)                   12.54    1302.45 f
+  mult_41/U2722/SN (FAx1_ASAP7_75t_R)                    48.88    1351.32 f
+  mult_41/U11282/Y (NOR2xp67_ASAP7_75t_R)                26.61    1377.94 r
+  mult_41/U11260/Y (NOR2x1_ASAP7_75t_R)                  22.80    1400.74 f
+  mult_41/U8023/Y (NAND2x1_ASAP7_75t_R)                  21.84    1422.57 r
+  mult_41/U9350/Y (NOR2x1_ASAP7_75t_R)                   16.57    1439.15 f
+  mult_41/U11610/Y (AOI21x1_ASAP7_75t_R)                 18.49    1457.63 r
+  mult_41/U9470/Y (OAI21x1_ASAP7_75t_R)                  13.88    1471.51 f
+  mult_41/U9320/Y (BUFx6f_ASAP7_75t_R)                   25.37    1496.88 f
+  mult_41/U665/Y (AOI21xp5_ASAP7_75t_R)                  17.99    1514.86 r
+  mult_41/U11598/Y (XOR2xp5_ASAP7_75t_R)                 14.15    1529.01 f
+  mult_41/product[89] (double_precision_fpu_multiplier_2stage_DW_mult_uns_1)
+                                                          0.00    1529.01 f
+  U967/Y (AOI22xp33_ASAP7_75t_R)                         19.27    1548.28 r
+  mprod_s1_reg[89]/D (DFFHQNx1_ASAP7_75t_R)               0.00    1548.28 r
+  data arrival time                                               1548.28
+
+  clock clk (rise edge)                                1665.00    1665.00
+  clock network delay (ideal)                             0.00    1665.00
+  clock uncertainty                                    -100.00    1565.00
+  mprod_s1_reg[89]/CLK (DFFHQNx1_ASAP7_75t_R)             0.00    1565.00 r
+  library setup time                                    -16.49    1548.51
+  data required time                                              1548.51
+  --------------------------------------------------------------------------
+  data required time                                              1548.51
+  data arrival time                                              -1548.28
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.23
+
+
+  Startpoint: operand1[49]
+              (input port clocked by clk)
+  Endpoint: mprod_s1_reg[94]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  input external delay                                  832.50     832.50 f
+  operand1[49] (in)                                       2.82     835.32 f
+  mult_41/a[49] (double_precision_fpu_multiplier_2stage_DW_mult_uns_1)
+                                                          0.00     835.32 f
+  mult_41/U11412/Y (INVx4_ASAP7_75t_R)                    5.27     840.59 r
+  mult_41/U8809/Y (BUFx6f_ASAP7_75t_R)                   15.31     855.90 r
+  mult_41/U8159/Y (INVxp33_ASAP7_75t_R)                  10.90     866.80 f
+  mult_41/U7891/Y (BUFx2_ASAP7_75t_R)                    36.43     903.22 f
+  mult_41/U10357/Y (XNOR2xp5_ASAP7_75t_R)                35.50     938.73 f
+  mult_41/U9346/Y (OAI22x1_ASAP7_75t_R)                  23.66     962.39 r
+  mult_41/U2752/SN (FAx1_ASAP7_75t_R)                    71.12    1033.51 f
+  mult_41/U2738/CON (FAx1_ASAP7_75t_R)                   30.05    1063.57 r
+  mult_41/U2738/SN (FAx1_ASAP7_75t_R)                    15.75    1079.32 f
+  mult_41/U8102/Y (INVxp67_ASAP7_75t_R)                  15.01    1094.33 r
+  mult_41/U8382/Y (INVx1_ASAP7_75t_R)                    12.50    1106.83 f
+  mult_41/U2732/SN (FAx1_ASAP7_75t_R)                    50.88    1157.70 r
+  mult_41/U2726/SN (FAx1_ASAP7_75t_R)                    72.81    1230.51 f
+  mult_41/U2723/SN (FAx1_ASAP7_75t_R)                    44.26    1274.78 f
+  mult_41/U11278/Y (INVxp67_ASAP7_75t_R)                 15.13    1289.90 r
+  mult_41/U11279/Y (INVx1_ASAP7_75t_R)                   12.54    1302.45 f
+  mult_41/U2722/SN (FAx1_ASAP7_75t_R)                    48.88    1351.32 f
+  mult_41/U11282/Y (NOR2xp67_ASAP7_75t_R)                26.61    1377.94 r
+  mult_41/U11260/Y (NOR2x1_ASAP7_75t_R)                  22.80    1400.74 f
+  mult_41/U8023/Y (NAND2x1_ASAP7_75t_R)                  21.84    1422.57 r
+  mult_41/U9350/Y (NOR2x1_ASAP7_75t_R)                   16.57    1439.15 f
+  mult_41/U11610/Y (AOI21x1_ASAP7_75t_R)                 18.49    1457.63 r
+  mult_41/U9470/Y (OAI21x1_ASAP7_75t_R)                  13.88    1471.51 f
+  mult_41/U9320/Y (BUFx6f_ASAP7_75t_R)                   25.37    1496.88 f
+  mult_41/U591/Y (AOI21xp5_ASAP7_75t_R)                  17.33    1514.20 r
+  mult_41/U11587/Y (XOR2xp5_ASAP7_75t_R)                 15.18    1529.38 f
+  mult_41/product[94] (double_precision_fpu_multiplier_2stage_DW_mult_uns_1)
+                                                          0.00    1529.38 f
+  U965/Y (AOI22xp33_ASAP7_75t_R)                         18.87    1548.25 r
+  mprod_s1_reg[94]/D (DFFHQNx1_ASAP7_75t_R)               0.00    1548.25 r
+  data arrival time                                               1548.25
+
+  clock clk (rise edge)                                1665.00    1665.00
+  clock network delay (ideal)                             0.00    1665.00
+  clock uncertainty                                    -100.00    1565.00
+  mprod_s1_reg[94]/CLK (DFFHQNx1_ASAP7_75t_R)             0.00    1565.00 r
+  library setup time                                    -16.49    1548.51
+  data required time                                              1548.51
+  --------------------------------------------------------------------------
+  data required time                                              1548.51
+  data arrival time                                              -1548.25
+  --------------------------------------------------------------------------
+  slack (MET)                                                        0.26
+
+
+1

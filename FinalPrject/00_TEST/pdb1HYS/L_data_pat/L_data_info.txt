@@ -1,0 +1,12 @@
+Source: pdb1HYS_s526_L_tril.mtx
+Total NNZ: 2190591
+Row Pointer Parts: 1
+Data Banks: 4
+Max Value Entries/File: 131072
+Max Col Entries/File: 262144
+Total Value Parts: 5
+Total Col Parts: 3
+Structure:
+  _LRP*.dat  : Row Pointers (32-bit)
+  _LVAL*.dat : Values (64-bit)
+  _LCOL*.dat : Column Indices (32-bit)
